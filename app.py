@@ -10,7 +10,7 @@ st.set_page_config(page_title="Vibe Check", page_icon="📊", layout="centered")
 @st.cache_resource
 def train_model():
     data = {
-        'mensagem': [
+        'message': [
             "Excelente trabalho equipa, batemos a meta!",
             "Adorei a apresentação de hoje, parabéns a todos.",
             "Mais um dia incrível no escritório, muito produtivo.",
@@ -21,23 +21,23 @@ def train_model():
             "O meu computador bloqueou outra vez, que frustração enorme.",
             "Não vou conseguir entregar isto a tempo, a carga de trabalho é irrealista."
         ],
-        'hora': [
+        'hour': [
             17, 14, 18,
             9, 10, 11,
             23, 2, 1
         ],
-        'sentimento': [
-            "Positivo", "Positivo", "Positivo", 
-            "Neutro", "Neutro", "Neutro", 
-            "Negativo", "Negativo", "Negativo"
+        'vibe': [
+            "Positive", "Positive", "Positive", 
+            "Neutral", "Neutral", "Neutral", 
+            "Negative", "Negative", "Negative"
         ]
     }
     df = pd.DataFrame(data)
     
     preprocessor = ColumnTransformer(
         transformers=[
-            ('message_processing', CountVectorizer(), 'mensagem'),
-            ('hour_processing', 'passthrough', ['hora'])
+            ('message_processing', CountVectorizer(), 'message'),
+            ('hour_processing', 'passthrough', ['hour'])
         ]
     )
     
@@ -46,7 +46,7 @@ def train_model():
         ('classifier', MultinomialNB())
     ])
     
-    model.fit(df[['mensagem', 'hora']], df['sentimento'])
+    model.fit(df[['message', 'hour']], df['vibe'])
     
     return model, model.classes_
 
@@ -63,13 +63,13 @@ with col1:
 with col2:
     hour_input = st.time_input("Time sent:")
 
-if st.button("Vibe check", use_container_width=True):
+if st.button("Vibe Check", use_container_width=True):
     if message_input.strip() == "":
         st.warning("Write a valid message")
     else:
         input_data = pd.DataFrame({
-            'mensagem': [message_input],
-            'hora': [hour_input.hour]
+            'message': [message_input],
+            'hour': [hour_input.hour]
         })
         
         prediction = model_nb.predict(input_data)[0]
@@ -78,12 +78,12 @@ if st.button("Vibe check", use_container_width=True):
         st.divider()
         st.subheader("Result")
         
-        if prediction == "Positivo":
-            st.success(f"Vibe Detected: **{prediction}** 🟢")
-        elif prediction == "Neutro":
-            st.info(f"Vibe Detected: **{prediction}** ⚪")
+        if prediction == "Positive":
+            st.success(f"Vibe Detected: **{prediction}**")
+        elif prediction == "Neutral":
+            st.info(f"Vibe Detected: **{prediction}**")
         else:
-            st.error(f"Vibe Detected: **{prediction}** 🔴")
+            st.error(f"Vibe Detected: **{prediction}**")
         
         st.write("### Probabilities")
         df_probs = pd.DataFrame({
