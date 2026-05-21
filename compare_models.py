@@ -36,7 +36,7 @@ df = pd.DataFrame(data)
 X = df[['message', 'hour']]
 y = df['vibe']
 
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=42)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=0)
 
     
 preprocessor = ColumnTransformer(
@@ -48,8 +48,8 @@ preprocessor = ColumnTransformer(
 
 models = {
     "Naive Bayes": MultinomialNB(),
-    "Decision Tree": DecisionTreeClassifier(random_state=42),
-    "Random Forest": RandomForestClassifier(random_state=42)
+    "Decision Tree": DecisionTreeClassifier(random_state=0),
+    "Random Forest": RandomForestClassifier(random_state=0)
 }
 
 for name, classifier in models.items():
