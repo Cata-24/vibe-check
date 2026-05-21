@@ -1,0 +1,409 @@
+message,hour,vibe
+"Excelente trabalho!",17,Positive
+"Batemos a meta do mês.",16,Positive
+"Adorei a apresentação.",14,Positive
+"O cliente aprovou tudo.",15,Positive
+"Ganhámos o projeto!",18,Positive
+"Parabéns à equipa.",17,Positive
+"O bug está resolvido.",16,Positive
+"A demo foi um sucesso.",12,Positive
+"Recebemos ótimo feedback.",11,Positive
+"Fechámos o contrato.",14,Positive
+"Estou muito orgulhoso.",16,Positive
+"A nossa ideia venceu.",15,Positive
+"Bónus aprovado para todos!",10,Positive
+"Código limpo e perfeito.",11,Positive
+"O design está brutal.",14,Positive
+"Muito obrigado pela ajuda.",15,Positive
+"Entregámos antes do prazo.",16,Positive
+"O novo colega é top.",11,Positive
+"Almoço de equipa hoje!",12,Positive
+"Faturação recorde.",18,Positive
+"Problema resolvido à primeira.",15,Positive
+"A gerência adorou.",10,Positive
+"Sinto-me muito motivado.",9,Positive
+"A pipeline está a verde.",14,Positive
+"Cliente super satisfeito.",16,Positive
+"Conseguimos o investimento.",11,Positive
+"Grande ambiente aqui.",17,Positive
+"Aprovado sem alterações.",15,Positive
+"Fim de semana merecido.",18,Positive
+"O onboarding foi ótimo.",10,Positive
+"App super rápida agora.",16,Positive
+"Reunião super produtiva.",14,Positive
+"Sexta-feira fantástica.",17,Positive
+"O teste passou.",11,Positive
+"Estamos num bom caminho.",15,Positive
+"Orgulho neste projeto.",16,Positive
+"Que alívio enorme.",17,Positive
+"Boa ideia, avança.",10,Positive
+"Excelente performance.",14,Positive
+"Gosto muito desta solução.",15,Positive
+"Isto está a voar.",16,Positive
+"Muito bom trabalho.",17,Positive
+"Resultados incríveis.",18,Positive
+"Aumento salarial aprovado.",11,Positive
+"Férias marcadas!",14,Positive
+"Melhor trimestre de sempre.",16,Positive
+"A equipa superou-se.",17,Positive
+"Amo trabalhar aqui.",18,Positive
+"Projeto concluído.",15,Positive
+"A nossa proposta é a melhor.",11,Positive
+"Tudo a funcionar bem.",10,Positive
+"Boa semana a todos.",9,Positive
+"Vitória da equipa.",16,Positive
+"O deploy correu bem.",14,Positive
+"Sem stress hoje.",15,Positive
+"A qualidade está top.",11,Positive
+"Chegámos aos objetivos.",17,Positive
+"Obrigado pelo esforço.",18,Positive
+"O sistema está estável.",10,Positive
+"Adoro esta feature.",14,Positive
+"O cliente elogiou-nos.",16,Positive
+"Bom dia equipa!",9,Positive
+"Temos luz verde.",11,Positive
+"A versão está fechada.",15,Positive
+"Ótima sincronização.",14,Positive
+"Feedback muito positivo.",17,Positive
+"O design foi elogiado.",16,Positive
+"Conseguimos acabar tudo.",18,Positive
+"Está perfeito assim.",11,Positive
+"Bom trabalho malta.",17,Positive
+"Apresentação fantástica.",15,Positive
+"O erro desapareceu.",14,Positive
+"Ótima resposta rápida.",10,Positive
+"Fiquei muito contente.",16,Positive
+"Isto vai ser um sucesso.",11,Positive
+"Estamos à frente do prazo.",15,Positive
+"O cliente está feliz.",14,Positive
+"Foi uma boa escolha.",16,Positive
+"Estou confiante nisto.",10,Positive
+"A reunião às 10h mantém-se?",9,Neutral
+"Segue o anexo para revisão.",10,Neutral
+"Podes enviar o ficheiro?",11,Neutral
+"A aguardar feedback.",14,Neutral
+"Onde está o link?",15,Neutral
+"Sala livre às 15h?",14,Neutral
+"Vou enviar a ata.",16,Neutral
+"Documento assinado.",10,Neutral
+"Amanhã faço teletrabalho.",17,Neutral
+"O servidor está a processar.",12,Neutral
+"Termino a chamada em breve.",15,Neutral
+"Slides na pasta partilhada.",9,Neutral
+"Revê a pull request, pf.",11,Neutral
+"Credenciais no chat privado.",14,Neutral
+"Reunião reagendada.",10,Neutral
+"Vou atualizar a wiki.",16,Neutral
+"Agendamos a revisão semanal?",11,Neutral
+"Mete-me em cc no email.",9,Neutral
+"Deploy em staging feito.",15,Neutral
+"Regras no canal geral.",14,Neutral
+"A analisar os requisitos.",10,Neutral
+"Quem tem acesso ao Drive?",11,Neutral
+"Fatura processada pelos RH.",12,Neutral
+"Vou tirar duas horas à tarde.",14,Neutral
+"Avaliação semestral amanhã.",10,Neutral
+"Plano de contingência arquivado.",16,Neutral
+"Aguardo pelo jurídico.",11,Neutral
+"Atualizem as férias.",15,Neutral
+"Migração às 20h.",16,Neutral
+"Relatório no dashboard.",9,Neutral
+"Aguardo os assets do design.",14,Neutral
+"O escritório fecha amanhã.",17,Neutral
+"Backup feito.",16,Neutral
+"Ticket na equipa técnica.",11,Neutral
+"Amanhã é o prazo.",10,Neutral
+"Recebeste o invite?",15,Neutral
+"A escrever o sumário.",14,Neutral
+"O Jira está atualizado.",11,Neutral
+"Ficamos alinhados assim.",10,Neutral
+"Ponto de situação feito.",14,Neutral
+"O código está no Git.",15,Neutral
+"Estou em pausa para almoço.",13,Neutral
+"Volto em 10 minutos.",11,Neutral
+"A impressora está sem papel.",14,Neutral
+"Podes aprovar o ticket?",10,Neutral
+"Vou criar uma branch nova.",11,Neutral
+"O ambiente de QA está up.",15,Neutral
+"Email enviado ao cliente.",14,Neutral
+"Tens disponibilidade agora?",16,Neutral
+"Li o teu email.",10,Neutral
+"Vou rever isso à tarde.",12,Neutral
+"O processo está pendente.",11,Neutral
+"Agendei a daily para as 9h.",16,Neutral
+"O ficheiro tem 10MB.",14,Neutral
+"Preciso do número de série.",10,Neutral
+"Vou fechar a porta.",15,Neutral
+"Alguém na sala 3?",11,Neutral
+"Vou fazer café.",10,Neutral
+"Tens um cabo de rede?",14,Neutral
+"A rede VPN está lenta.",15,Neutral
+"Estou a instalar a atualização.",11,Neutral
+"Vou reiniciar o PC.",10,Neutral
+"A porta traseira está fechada.",16,Neutral
+"Recebi a encomenda.",11,Neutral
+"As luzes estão acesas?",17,Neutral
+"Vou sair às 18h hoje.",14,Neutral
+"Qual é o ID do projeto?",10,Neutral
+"Envia o PDF por favor.",11,Neutral
+"Estou farto desta pressão.",23,Negative
+"O PC bloqueou outra vez.",2,Negative
+"Prazo irrealista.",1,Negative
+"Perdemos o contrato.",16,Negative
+"Reunião que era um email.",15,Negative
+"A apagar fogos todos os dias.",18,Negative
+"Ninguém responde aos emails.",17,Negative
+"O servidor foi abaixo.",22,Negative
+"Trabalho não valorizado.",20,Negative
+"Mudaram os requisitos outra vez.",14,Negative
+"Ficou em águas de bacalhau.",11,Negative
+"Horas extra não pagas.",21,Negative
+"Ambiente insustentável.",19,Negative
+"Bloqueados pela infraestrutura.",15,Negative
+"Impossível focar com este barulho.",14,Negative
+"Bug crítico em produção.",18,Negative
+"Ninguém testou isto.",10,Negative
+"Farto deste micro-management.",16,Negative
+"Cliente super arrogante.",17,Negative
+"Aumentos salariais nunca chegam.",19,Negative
+"Este código é código esparguete.",2,Negative
+"A carregar a equipa às costas.",18,Negative
+"O cliente deu ghosting.",15,Negative
+"Fazer fretes não é a minha função.",14,Negative
+"Despediram malta e eu sofro.",23,Negative
+"Burnout na equipa toda.",20,Negative
+"Pedem milagres sem orçamento.",11,Negative
+"Servidores super lentos.",10,Negative
+"Voltámos à estaca zero.",9,Negative
+"Promessa de bónus falsa.",16,Negative
+"Desorganização total.",17,Negative
+"Exausto de reuniões tardias.",19,Negative
+"Ambiente tóxico.",8,Negative
+"Bloquearam os meus acessos.",9,Negative
+"Comunicação interna miserável.",15,Negative
+"Fim de semana arruinado.",22,Negative
+"Sistema impossível de manter.",2,Negative
+"Ninguém assume a culpa.",16,Negative
+"Estou pelos cabelos com isto.",17,Negative
+"Mais um dia para esquecer.",21,Negative
+"Estou a ponderar despedir-me.",23,Negative
+"Não sou pago para isto.",18,Negative
+"O projeto é um desastre.",14,Negative
+"Tudo feito em cima do joelho.",15,Negative
+"Péssima gestão de tempo.",11,Negative
+"Estão a gozar com a nossa cara.",10,Negative
+"É só incompetência.",16,Negative
+"Estou com uma dor de cabeça.",17,Negative
+"Sempre a mesma desculpa.",14,Negative
+"Não aguento mais esta empresa.",22,Negative
+"O código antigo é um lixo.",2,Negative
+"O prazo acaba daqui a 1 hora.",18,Negative
+"Ficou tudo estragado no merge.",15,Negative
+"Ninguém me ajuda nisto.",10,Negative
+"Estou a trabalhar sozinho.",20,Negative
+"Tiram-me a motivação toda.",16,Negative
+"O chefe não percebe nada disto.",14,Negative
+"Isto não faz sentido nenhum.",11,Negative
+"Processo super burocrático e inútil.",15,Negative
+"Falta de profissionalismo total.",17,Negative
+"Não se consegue trabalhar aqui.",9,Negative
+"Os testes falharam todos.",1,Negative
+"Apagaram a base de dados.",2,Negative
+"Estou exausto e farto.",23,Negative
+"O cliente recusou pagar.",16,Negative
+"Não tenho condições de trabalho.",14,Negative
+"A net está sempre a cair.",10,Negative
+"Equipamento obsoleto e lento.",11,Negative
+"Mais do mesmo, não muda nada.",15,Negative
+"A app rebenta logo a abrir.",18,Negative
+"Fui ignorado na reunião.",17,Negative
+"Roubaram a minha ideia.",14,Negative
+"Estou stressado com esta entrega.",21,Negative
+"O budget acabou a meio.",10,Negative
+"Mentiram-me sobre o cargo.",19,Negative
+"Excelente progresso hoje.",17,Positive
+"Obrigado pela paciência.",16,Positive
+"O cliente está maravilhado.",15,Positive
+"Fechámos a sprint com sucesso.",18,Positive
+"Boa iniciativa, avança.",14,Positive
+"O design final está lindo.",11,Positive
+"Agradeço imenso a disponibilidade.",10,Positive
+"Reunião incrivelmente útil.",16,Positive
+"O código novo está super otimizado.",14,Positive
+"Batemos o recorde de vendas.",17,Positive
+"A minha avaliação foi fantástica.",12,Positive
+"Gosto muito desta abordagem.",15,Positive
+"Estamos no bom caminho.",11,Positive
+"O erro foi corrigido em tempo recorde.",16,Positive
+"Equipa unida e a faturar.",18,Positive
+"Feedback espetacular do diretor.",10,Positive
+"O projeto foi aceite sem reservas.",14,Positive
+"Sinto que evoluí imenso aqui.",15,Positive
+"As métricas estão excelentes.",11,Positive
+"Ótima energia na sala hoje.",16,Positive
+"Aprovado! Vamos celebrar.",17,Positive
+"A nossa solução é inovadora.",10,Positive
+"O deploy foi super tranquilo.",14,Positive
+"Trabalho de equipa irrepreensível.",15,Positive
+"Estou muito grato pela promoção.",9,Positive
+"A qualidade subiu imenso.",16,Positive
+"O cliente pediu para continuar.",11,Positive
+"A app está super fluida.",14,Positive
+"Resolvemos isto mais cedo.",17,Positive
+"Ótimo ambiente de trabalho.",18,Positive
+"Fiquei fã desta nova feature.",15,Positive
+"A gerência deu os parabéns.",10,Positive
+"O design agradou a todos.",11,Positive
+"Fizemos um trabalho épico.",16,Positive
+"Sinto-me valorizado na empresa.",14,Positive
+"Muito bom gosto no relatório.",15,Positive
+"O tráfego no site duplicou.",17,Positive
+"O novo sistema é genial.",10,Positive
+"Estamos todos de parabéns.",18,Positive
+"Conseguimos o acordo.",11,Positive
+"O processo ficou mais ágil.",16,Positive
+"Este projeto é o meu orgulho.",15,Positive
+"Excelente capacidade de resposta.",14,Positive
+"Superámos as expectativas.",17,Positive
+"Fatura aprovada sem stress.",10,Positive
+"A equipa tem um talento brutal.",11,Positive
+"Foi a melhor call do mês.",16,Positive
+"Bati a minha meta pessoal.",15,Positive
+"O código está imaculado.",14,Positive
+"Que alívio ter isto despachado.",18,Positive
+"A interface está muito intuitiva.",11,Positive
+"O cliente quer investir mais.",16,Positive
+"Agradeço a vossa flexibilidade.",15,Positive
+"Sexta-feira sem bugs críticos.",17,Positive
+"A campanha foi um estouro.",10,Positive
+"O utilizador final adorou.",14,Positive
+"Sinto uma motivação gigante.",9,Positive
+"O plano de negócios foi elogiado.",11,Positive
+"A nossa taxa de sucesso é alta.",16,Positive
+"Que orgulho pertencer a esta equipa.",18,Positive
+"O problema foi extinto.",15,Positive
+"A nova política de RH é ótima.",14,Positive
+"A minha ideia foi implementada.",17,Positive
+"O cliente sorriu a reunião toda.",11,Positive
+"Conseguimos o prémio de inovação.",16,Positive
+"O tempo de carga reduziu a metade.",15,Positive
+"O novo logo está espetacular.",14,Positive
+"Vamos ter direito a ponte.",10,Positive
+"A minha ideia foi aceite à primeira.",17,Positive
+"Resultados além do esperado.",18,Positive
+"O cliente enviou um agradecimento.",11,Positive
+"A funcionalidade está top.",16,Positive
+"Um dia em cheio.",15,Positive
+"A reunião de hoje foi curta e útil.",14,Positive
+"Vou fechar o ticket.",11,Neutral
+"Já recebi o teu e-mail.",10,Neutral
+"Envio o relatório à tarde.",14,Neutral
+"Alguém tem o link do Zoom?",9,Neutral
+"A impressora do segundo andar não funciona.",15,Neutral
+"Vou tirar notas na reunião.",11,Neutral
+"Podem atualizar os vossos calendários?",16,Neutral
+"A equipa de limpeza já passou?",17,Neutral
+"Falta assinar a página 3.",10,Neutral
+"Excelente dinâmica na reunião.",17,Positive
+"O feedback 360 foi muito útil.",16,Positive
+"A equipa de marketing fez magia.",15,Positive
+"Os testes de carga passaram com distinção.",18,Positive
+"Gosto muito do rumo que estamos a levar.",14,Positive
+"As novas cadeiras são super confortáveis.",11,Positive
+"A festa da empresa vai ser incrível.",10,Positive
+"Boa proatividade na resolução do ticket.",16,Positive
+"O cliente quer antecipar a renovação.",14,Positive
+"Bati todos os meus KPIs este mês.",17,Positive
+"A formação de hoje foi excelente.",12,Positive
+"O ambiente na copa estava super animado.",15,Positive
+"O código novo poupa-nos horas de trabalho.",11,Positive
+"Conseguimos fechar a parceira estratégica.",16,Positive
+"A nossa apresentação arrasou.",18,Positive
+"A chefia elogiou a minha postura.",10,Positive
+"O projeto foi entregue imaculado.",14,Positive
+"Sinto-me com energia para esta semana.",9,Positive
+"A nova ferramenta é muito fácil de usar.",11,Positive
+"Ótima sincronização entre departamentos.",16,Positive
+"A gerência aprovou a nova contratação.",17,Positive
+"O meu artigo foi publicado no blog.",10,Positive
+"Foi uma vitória suada mas merecida.",14,Positive
+"Trabalho limpo e organizado, parabéns.",15,Positive
+"Estou muito grato pela vossa ajuda hoje.",18,Positive
+"A qualidade de som da nova sala é top.",16,Positive
+"O cliente enviou bombons para a equipa.",11,Positive
+"A interface de administração está brutal.",14,Positive
+"A nossa app subiu no ranking.",17,Positive
+"Sexta-feira feliz para toda a equipa.",18,Positive
+"O segundo monitor ajuda imenso.",15,Positive
+"A ideia do brainstorming foi genial.",10,Positive
+"Estamos a crescer a um ritmo fantástico.",11,Positive
+"O processo de onboarding foi perfeito.",16,Positive
+"Vou fechar o computador mais cedo hoje.",11,Neutral
+"Já assinei o formulário de despesas.",10,Neutral
+"Preciso de um cabo USB-C.",14,Neutral
+"A luz da sala de reuniões está fundida.",9,Neutral
+"Amanhã faço pausa para almoço às 13h.",15,Neutral
+"O documento está no Sharepoint.",11,Neutral
+"Agendem as férias até sexta-feira.",16,Neutral
+"A máquina da água precisa de um garrafão.",17,Neutral
+"Deixei o meu caderno na sala 2.",10,Neutral
+"Vou em modo não incomodar durante 1h.",13,Neutral
+"O meu fone direito deixou de dar.",18,Neutral
+"Os acessos à base de dados expiraram.",11,Neutral
+"A atualização do Windows demora 10 minutos.",14,Neutral
+"Tens a password do Wi-Fi de convidados?",15,Neutral
+"O meu rato está com mau contacto.",10,Neutral
+"Vou aquecer o almoço ao micro-ondas.",12,Neutral
+"A porta da entrada principal está aberta?",16,Neutral
+"O servidor vai reiniciar à meia-noite.",11,Neutral
+"Já recebi o convite do Teams.",14,Neutral
+"A que horas começa a daily?",15,Neutral
+"Preciso de permissões de escrita na pasta.",10,Neutral
+"O ficheiro Excel está bloqueado para edição.",11,Neutral
+"Deixei os brindes na receção.",16,Neutral
+"Estou a instalar a nova firewall.",14,Neutral
+"A câmara do portátil tem fita cola.",15,Neutral
+"Onde é que deito a reciclagem?",10,Neutral
+"Vou limpar a minha secretária à tarde.",11,Neutral
+"Amanhã temos simulação de incêndio.",14,Neutral
+"O alarme tocou acidentalmente.",16,Neutral
+"Estou a fazer o logoff do sistema.",18,Neutral
+"As janelas do escritório não abrem.",17,Neutral
+"O portátil está a aquecer imenso.",9,Neutral
+"Vou criar um grupo no Slack para isto.",14,Neutral
+"A sala de descanso está ocupada.",11,Neutral
+"O cliente bloqueou a nossa proposta.",23,Negative
+"Não consigo ligar-me à VPN desde manhã.",10,Negative
+"A carga térmica nesta sala é insuportável.",15,Negative
+"O código antigo foi feito por estagiários.",2,Negative
+"A minha avaliação não faz sentido nenhum.",21,Negative
+"Estou cansado de assumir os erros dos outros.",18,Negative
+"A aplicação tem vazamento de memória.",15,Negative
+"Mudaram as regras sem avisar ninguém.",14,Negative
+"O meu aumento foi recusado outra vez.",19,Negative
+"Estou a trabalhar num projeto sem futuro.",22,Negative
+"Micro-gestão no chat a cada 5 minutos.",17,Negative
+"Perdi uma hora de trabalho porque falhou a luz.",16,Negative
+"A empresa não oferece formação nenhuma.",15,Negative
+"O ambiente de open space tira-me o foco.",20,Negative
+"Exigem dedicação mas tratam-nos mal.",14,Negative
+"O cliente está a ameaçar processar-nos.",17,Negative
+"Não há dinheiro para contratar seniores.",11,Negative
+"Reuniões inúteis que quebram o meu ritmo.",18,Negative
+"Estou a cobrir as férias de três pessoas.",23,Negative
+"Faltam-me ao respeito com estas ordens.",19,Negative
+"O servidor de testes rebentou completamente.",2,Negative
+"Sinto-me uma máquina de escrever código.",16,Negative
+"Fiz o que mandaram e afinal não era assim.",15,Negative
+"A equipa de design atrasou tudo de novo.",14,Negative
+"A chefia não tem noção do tempo que isto leva.",21,Negative
+"Cortaram-me a palavra a meio da apresentação.",22,Negative
+"O projeto é aborrecido e monótono.",17,Negative
+"A comunicação da liderança é confusa.",18,Negative
+"Puseram-me numa equipa com a qual não me dou.",20,Negative
+"As horas extras deviam ser crime.",16,Negative
+"A minha paciência para aquele cliente acabou.",15,Negative
+"Não há condições para regressar ao escritório.",23,Negative
+"As ferramentas que usamos são arcaicas.",14,Negative
+"O budget para licenças foi cortado a zero.",11,Negative
+"O diretor só aparece para criticar.",17,Negative
