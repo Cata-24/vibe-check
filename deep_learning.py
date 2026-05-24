@@ -11,11 +11,10 @@ st.set_page_config(page_title="Vibe Check - Deep Learning", page_icon="🧠", la
 
 @st.cache_resource
 def train_model():
-    # Load dataset. Fallback to a small dummy dataset if dataset.csv is missing in the directory.
     if os.path.exists("dataset.csv"):
         df = pd.read_csv("dataset.csv")
     else:
-        st.warning("⚠️ 'dataset.csv' not found. Training on a small default sample.")
+        st.warning("'dataset.csv' not found. Training on a small default sample.")
         data = {
             'message': [
                 "Excelente trabalho equipa, batemos a meta!",
@@ -30,7 +29,6 @@ def train_model():
         }
         df = pd.DataFrame(data)
     
-    # 1. Preprocessor uses TfidfVectorizer for text (better for Neural Networks)
     preprocessor = ColumnTransformer(
         transformers=[
             ('message_processing', TfidfVectorizer(), 'message'),
@@ -38,22 +36,18 @@ def train_model():
         ]
     )
     
-    # 2. Pipeline uses the Multilayer Perceptron (MLP) Artificial Neural Network
     model = Pipeline(steps=[
         ('preprocessor', preprocessor),
         ('classifier', MLPClassifier(hidden_layer_sizes=(100,), max_iter=500, random_state=42))
     ])
     
-    # Train the model
     model.fit(df[['message', 'hour']], df['vibe'])
     
     return model, model.classes_
 
-# Initialize training
 model_mlp, classes = train_model()
 
-# --- UI Setup ---
-st.title("🧠 Vibe Check")
+st.title("Vibe Check")
 st.markdown("**Deep Learning Edition** - Powered by a *Multilayer Perceptron (MLP)* and *TF-IDF*.")
 st.divider()
 
@@ -69,20 +63,17 @@ if st.button("Vibe Check", use_container_width=True):
     if message_input.strip() == "":
         st.warning("Write a valid message")
     else:
-        # Format the user input into a DataFrame
         input_data = pd.DataFrame({
             'message': [message_input],
             'hour': [hour_input.hour]
         })
         
-        # Predict Vibe and Probabilities
         prediction = model_mlp.predict(input_data)[0]
         probabilities = model_mlp.predict_proba(input_data)[0]
         
         st.divider()
         st.subheader("Result")
         
-        # Display Result Label
         if prediction == "Positive":
             st.success(f"Vibe Detected: **{prediction}**")
         elif prediction == "Neutral":
@@ -90,7 +81,6 @@ if st.button("Vibe Check", use_container_width=True):
         else:
             st.error(f"Vibe Detected: **{prediction}**")
         
-        # Display Neural Network confidence chart
         st.write("### Neural Network Confidence")
         df_probs = pd.DataFrame({
             "Category": classes,
