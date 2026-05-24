@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.preprocessing import OneHotEncoder
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.pipeline import Pipeline
 from sklearn.compose import ColumnTransformer
@@ -9,35 +10,12 @@ st.set_page_config(page_title="Vibe Check", page_icon="📊", layout="centered")
 
 @st.cache_resource
 def train_model():
-    data = {
-        'message': [
-            "Excelente trabalho equipa, batemos a meta!",
-            "Adorei a apresentação de hoje, parabéns a todos.",
-            "Mais um dia incrível no escritório, muito produtivo.",
-            "Segue o relatório mensal em anexo para revisão.",
-            "A reunião de amanhã mantém-se às 10h?",
-            "Fico a aguardar feedback sobre o documento.",
-            "Estou muito cansado desta pressão constante e prazos curtos.",
-            "O meu computador bloqueou outra vez, que frustração enorme.",
-            "Não vou conseguir entregar isto a tempo, a carga de trabalho é irrealista."
-        ],
-        'hour': [
-            17, 14, 18,
-            9, 10, 11,
-            23, 2, 1
-        ],
-        'vibe': [
-            "Positive", "Positive", "Positive", 
-            "Neutral", "Neutral", "Neutral", 
-            "Negative", "Negative", "Negative"
-        ]
-    }
-    df = pd.DataFrame(data)
+    df = pd.read_csv("dataset.csv")
     
     preprocessor = ColumnTransformer(
         transformers=[
             ('message_processing', CountVectorizer(), 'message'),
-            ('hour_processing', 'passthrough', ['hour'])
+            ('hour_processing', OneHotEncoder(handle_unknown='ignore'), ['hour'])
         ]
     )
     

@@ -1,69 +1,62 @@
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.preprocessing import OneHotEncoder
 from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, classification_report
+import os
 
-data = {
-    'message': [
-        "Excelente trabalho equipa, batemos a meta!",
-        "Adorei a apresentação de hoje, parabéns a todos.",
-        "Mais um dia incrível no escritório, muito produtivo.",
-        "Boa tarde, o projeto foi aprovado pelo cliente.",
-        "Segue o relatório mensal em anexo para revisão.",
-        "A reunião de amanhã mantém-se às 10h?",
-        "Fico a aguardar feedback sobre o documento.",
-        "Podes enviar-me os ficheiros atualizados?",
-        "Estou muito cansado desta pressão constante e prazos curtos.",
-        "O meu computador bloqueou outra vez, que frustração enorme.",
-        "Não vou conseguir entregar isto a tempo, a carga de trabalho é irrealista.",
-        "Infelizmente, perdemos o contrato com aquele fornecedor."
-    ],
-    'hour': [17, 14, 18, 15, 9, 10, 11, 12, 23, 2, 1, 22],
-    'vibe': [
-        "Positive", "Positive", "Positive", "Positive",
-        "Neutral", "Neutral", "Neutral", "Neutral",
-        "Negative", "Negative", "Negative", "Negative"
-    ]
-}
-
-df = pd.DataFrame(data)
+if os.path.exists("dataset.csv"):
+    df = pd.read_csv("dataset.csv")
+else:
+    raise FileNotFoundError("dataset.csv missing.")
 
 X = df[['message', 'hour']]
 y = df['vibe']
 
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=42)
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=0)
 
-    
-preprocessor = ColumnTransformer(
+preprocessor_combined = ColumnTransformer(
     transformers=[
         ('message_processing', CountVectorizer(), 'message'),
-        ('hour_processing', 'passthrough', ['hour'])
+        ('hour_processing', OneHotEncoder(handle_unknown='ignore'), ['hour'])
+    ]
+)
+
+preprocessor_text_only = ColumnTransformer(
+    transformers=[
+        ('message_processing', CountVectorizer(), 'message')
     ]
 )
 
 models = {
     "Naive Bayes": MultinomialNB(),
-    "Decision Tree": DecisionTreeClassifier(random_state=42),
-    "Random Forest": RandomForestClassifier(random_state=42)
+    "Decision Tree": DecisionTreeClassifier(random_state=0),
+    "Random Forest": RandomForestClassifier(random_state=0)
 }
 
+print("================== Performance Comparison Report ==================")
 for name, classifier in models.items():
-    model = Pipeline(steps=[
-        ('preprocessor', preprocessor),
-        ('classifier', classifier)
-    ])
+    pipeline_a = Pipeline([('preprocessor', preprocessor_combined), ('classifier', classifier)])
+    pipeline_a.fit(X_train, y_train)
+    y_pred_a = pipeline_a.predict(X_test)
     
-    model.fit(X_train, y_train)
-    y_pred = model.predict(X_test)
+    acc_a = accuracy_score(y_test, y_pred_a)
+    report_a = classification_report(y_test, y_pred_a, output_dict=True, zero_division=0)
+    macro_a = report_a['macro avg'] 
     
-    accuracy = accuracy_score(y_test, y_pred)
-    report = classification_report(y_test, y_pred, zero_division=0)
+    pipeline_b = Pipeline([('preprocessor', preprocessor_text_only), ('classifier', classifier)])
+    pipeline_b.fit(X_train[['message']], y_train)
+    y_pred_b = pipeline_b.predict(X_test)
     
-    print(f"---------------- {name} ----------------")
-    print(f"Accuracy: {accuracy:.2f}")
-    print(report)
+    acc_b = accuracy_score(y_test, y_pred_b)
+    report_b = classification_report(y_test, y_pred_b, output_dict=True, zero_division=0)
+    macro_b = report_b['macro avg']
+
+    print(f"\n--- {name} ---")
+    print(f"  [Text + Hour] Accuracy: {acc_a:.2f} | Precision: {macro_a['precision']:.2f} | Recall: {macro_a['recall']:.2f} | F1-Score: {macro_a['f1-score']:.2f}")
+    print(f"  [Text Only]   Accuracy: {acc_b:.2f} | Precision: {macro_b['precision']:.2f} | Recall: {macro_b['recall']:.2f} | F1-Score: {macro_b['f1-score']:.2f}")
