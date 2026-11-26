@@ -4,7 +4,7 @@ Workplace sentiment analysis using Natural Language Processing and temporal cont
 
 ## Academic Context
 
-This project was developed in an academic environment at the Faculty of Engineering of the University of Porto (FEUP) for the Artificial Intelligence (Inteligência Artificial - IA) course. Developed in a team of 3 students: Vasco Gonçalves, Catarina Bastos, and Martim Neves.
+This project was developed in an academic environment at the Faculty of Engineering of the University of Porto (FEUP) for the Artificial Intelligence (Inteligência Artificial - IA) course. Developed in a team of 3 students: Catarina Bastos, Vasco Gonçalves and Martim Neves.
 
 ## Overview
 
